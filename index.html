@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Currículo de Karla C. R. Ferreira" />
+  <title>Karla C. R. Ferreira | Currículo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-gradient" aria-hidden="true"></div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <nav class="nav" aria-label="Navegação principal">
+    <ul>
+      <li><a href="#hero" data-nav><i class="fa-solid fa-user"></i> Início</a></li>
+      <li><a href="#experiencia" data-nav><i class="fa-solid fa-briefcase"></i> Experiência</a></li>
+      <li><a href="#formacao" data-nav><i class="fa-solid fa-graduation-cap"></i> Formação</a></li>
+      <li><a href="#conhecimentos" data-nav><i class="fa-solid fa-laptop-code"></i> Conhecimentos</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="hero" class="section hero">
+      <div class="hero__content reveal">
+        <div class="hero__photo-wrap">
+          <span class="hero__ring"></span>
+          <img
+            src="Foto Karla.jpg"
+            alt="Foto de Karla"
+            class="hero__photo"
+            width="280"
+            height="280"
+          />
+        </div>
+        <div class="hero__text">
+          <p class="hero__greeting"><i class="fa-solid fa-hand-sparkles"></i> Olá, eu sou</p>
+          <h1 class="hero__name">Karla C. R. Ferreira</h1>
+          <p class="hero__tagline typewriter" data-text="Formada em Administração de Empresas, transformo gestão e estratégia em resultados com propósito."></p>
+          <div class="hero__links">
+            <div class="contact-dropdown">
+              <button
+                type="button"
+                class="btn btn--ghost"
+                id="contactToggle"
+                aria-expanded="false"
+                aria-controls="contactPanel"
+              >
+                <i class="fa-solid fa-envelope"></i> Contato
+                <i class="fa-solid fa-chevron-down contact-dropdown__chevron" aria-hidden="true"></i>
+              </button>
+              <div id="contactPanel" class="contact-panel" hidden>
+                <a href="tel:+5521999796514"><i class="fa-solid fa-phone"></i> (21) 99979-6514</a>
+                <a href="mailto:karlacrf@gmail.com"><i class="fa-solid fa-envelope"></i> karlacrf@gmail.com</a>
+              </div>
+            </div>
+            <a href="#experiencia" class="btn btn--primary"><i class="fa-solid fa-arrow-down"></i> Ver experiência</a>
+          </div>
+        </div>
+      </div>
+      <a href="#experiencia" class="hero__scroll" aria-label="Rolar para experiência">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <section id="experiencia" class="section">
+      <header class="section__header reveal">
+        <span class="section__label"><i class="fa-solid fa-briefcase"></i> Carreira</span>
+        <h2>Experiência Profissional</h2>
+        <p class="section__subtitle">Mais de quatro décadas em gestão administrativa, associações e serviços a servidores públicos.</p>
+      </header>
+      <div class="timeline">
+        <article class="timeline__item reveal" style="--delay: 0">
+          <div class="timeline__marker"><i class="fa-solid fa-landmark"></i></div>
+          <div class="timeline__card">
+            <div class="timeline__meta">
+              <time datetime="2026-09">01/09/2026 — Atual</time>
+              <span class="timeline__badge">Atual</span>
+            </div>
+            <h3>Administração Geral</h3>
+            <p class="timeline__company">
+              <i class="fa-solid fa-building-columns"></i>
+              Federação das Associações e Sindicatos dos Servidores Públicos do Estado e Município do Rio de Janeiro — FASP-RJ
+            </p>
+            <ul class="timeline__list">
+              <li>Atuação na administração geral da federação.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline__item reveal" style="--delay: 1">
+          <div class="timeline__marker"><i class="fa-solid fa-house-laptop"></i></div>
+          <div class="timeline__card">
+            <div class="timeline__meta">
+              <time datetime="2014-07">07/2014 — Atual</time>
+              <span class="timeline__badge">Home Office</span>
+            </div>
+            <h3>Consultoria para associações de servidores públicos</h3>
+            <p class="timeline__company"><i class="fa-solid fa-location-dot"></i> Rio de Janeiro · Remoto</p>
+            <ul class="timeline__list">
+              <li>Consultoria a associações de servidores públicos.</li>
+              <li>Atuação direta nas plataformas de consignação do Estado e do Município do Rio de Janeiro.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline__item reveal" style="--delay: 2">
+          <div class="timeline__marker"><i class="fa-solid fa-users-gear"></i></div>
+          <div class="timeline__card">
+            <div class="timeline__meta">
+              <time datetime="1996-10/2014-06">10/1996 — 06/2014</time>
+            </div>
+            <h3>Responsável pela secretaria — administração e informática</h3>
+            <p class="timeline__company">
+              <i class="fa-solid fa-building"></i>
+              Associação dos Servidores Públicos Estaduais e Municipais do Estado do Rio de Janeiro — ASPEM-RJ
+            </p>
+            <ul class="timeline__list">
+              <li>Gestão da secretaria e de toda a parte administrativa.</li>
+              <li>Responsável pela área de informática da associação.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline__item reveal" style="--delay: 3">
+          <div class="timeline__marker"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="timeline__card">
+            <div class="timeline__meta">
+              <time datetime="1984-04/1996-09">04/1984 — 09/1996</time>
+            </div>
+            <h3>Bradesco Seguros</h3>
+            <p class="timeline__company"><i class="fa-solid fa-location-dot"></i> Rio de Janeiro</p>
+            <ul class="timeline__list">
+              <li>Atuação profissional na companhia de seguros.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="formacao" class="section section--alt">
+      <header class="section__header reveal">
+        <span class="section__label"><i class="fa-solid fa-graduation-cap"></i> Educação</span>
+        <h2>Formação</h2>
+        <p class="section__subtitle">Base acadêmica e aprendizado contínuo.</p>
+      </header>
+      <div class="cards-grid cards-grid--duo">
+        <article class="card reveal" style="--delay: 0">
+          <div class="card__icon"><i class="fa-solid fa-book-open"></i></div>
+          <h3>Bacharelado em Administração de Empresas</h3>
+          <p class="card__institution">Universidade Estácio de Sá</p>
+          <p class="card__period"><i class="fa-regular fa-calendar"></i> Conclusão em 1986</p>
+          <p class="card__desc">Formação em gestão, planejamento e administração de organizações.</p>
+        </article>
+        <article class="card reveal" style="--delay: 1">
+          <div class="card__icon"><i class="fa-solid fa-brain"></i></div>
+          <h3>Pós-graduação em Inteligência Artificial</h3>
+          <p class="card__institution">Anhanguera</p>
+          <p class="card__period"><i class="fa-regular fa-calendar"></i> Em curso — 2026</p>
+          <p class="card__desc">Aprofundamento em IA aplicada à gestão e à tomada de decisão.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="conhecimentos" class="section">
+      <header class="section__header reveal">
+        <span class="section__label"><i class="fa-solid fa-toolbox"></i> Habilidades</span>
+        <h2>Conhecimentos técnicos</h2>
+        <p class="section__subtitle">Ferramentas e formação complementar que apoiam o dia a dia profissional.</p>
+      </header>
+      <div class="cards-grid cards-grid--duo skills-grid">
+        <article class="card skill-card reveal" style="--delay: 0">
+          <div class="card__icon"><i class="fa-brands fa-microsoft"></i></div>
+          <h3>Microsoft Office 365</h3>
+          <p class="card__desc">Domínio do pacote Microsoft 365 para produtividade, documentos, planilhas, apresentações e ferramentas colaborativas.</p>
+        </article>
+        <article class="card skill-card reveal" style="--delay: 1">
+          <div class="card__icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Curso de Delphi</h3>
+          <p class="card__desc">Formação em desenvolvimento com Delphi para criação e manutenção de aplicações e sistemas.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer reveal">
+    <p><i class="fa-regular fa-heart"></i> Karla C. R. Ferreira</p>
+    <div class="footer__social">
+      <a href="tel:+5521999796514" aria-label="Telefone"><i class="fa-solid fa-phone"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="mailto:karlacrf@gmail.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </footer>
+
+  <button type="button" class="back-top" id="backTop" aria-label="Voltar ao topo">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
